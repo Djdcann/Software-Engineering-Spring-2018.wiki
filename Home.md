@@ -1,1 +1,1 @@
-Welcome to the Software-Engineering-Spring-2018 wiki!
+Welcome to Derek's Software Engineering Blog!
