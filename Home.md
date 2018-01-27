@@ -2,5 +2,6 @@ Welcome to Derek's Software Engineering Blog!
 
 Links to each weekly blog post will be provided here and on the sidebar of the GitHub wiki.
 
-[Blog 1](https://github.com/Djdcann/Software-Engineering-Spring-2018/wiki/Blog-01-08-2018)
-[Blog 2](https://github.com/Djdcann/Software-Engineering-Spring-2018/wiki/Blog-01-15-2018)
+## Pages
+- [Blog 1](https://github.com/Djdcann/Software-Engineering-Spring-2018/wiki/Blog-01-08-2018)
+- [Blog 2](https://github.com/Djdcann/Software-Engineering-Spring-2018/wiki/Blog-01-15-2018)
