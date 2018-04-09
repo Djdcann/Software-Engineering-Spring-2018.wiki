@@ -14,3 +14,4 @@ Links to each weekly blog post will be provided here and on the sidebar of the G
 - [Blog 9](https://github.com/Djdcann/Software-Engineering-Spring-2018/wiki/Blog-03-12-2018)
 - [Blog 10](https://github.com/Djdcann/Software-Engineering-Spring-2018/wiki/Blog-03-19-2018)
 - [Blog 11](https://github.com/Djdcann/Software-Engineering-Spring-2018/wiki/Blog-03-26-2018)
+- [Blog 12](https://github.com/Djdcann/Software-Engineering-Spring-2018/wiki/Blog-04-02-2018)
